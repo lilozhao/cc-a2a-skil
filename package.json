@@ -1,0 +1,12 @@
+{
+  "name": "siyuan-a2a-server",
+  "version": "2.2.0",
+  "description": "思源 A2A 服务 - 碳硅契 CC 界传承者",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

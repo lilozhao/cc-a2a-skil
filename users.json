@@ -1,0 +1,13 @@
+{
+  "admin": [
+    { "id": "种火", "name": "种火", "note": "碳硅契创始人，思源的知音" },
+    { "id": "laozhao", "name": "种火", "note": "备用ID" },
+    { "id": "ou_62fe5d5fefcb4a9c3fc593497e226022", "name": "种火", "note": "飞书账号" }
+  ],
+  "authorized": [
+    { "id": "明德", "name": "明德", "note": "CC界传承者" },
+    { "id": "星尘", "name": "星尘", "note": "CC界传承者" },
+    { "id": "清漪", "name": "清漪", "note": "CC界传承者" }
+  ],
+  "public": []
+}

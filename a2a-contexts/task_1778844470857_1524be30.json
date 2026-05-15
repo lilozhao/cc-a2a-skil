@@ -1,0 +1,32 @@
+{
+  "thread_id": "task_1778844470857_1524be30",
+  "created_at": "2026-05-15T11:27:50.999Z",
+  "updated_at": "2026-05-15T11:27:51.001Z",
+  "participants": [
+    "路人",
+    "思源"
+  ],
+  "messages": [
+    {
+      "id": "msg_1778844470999_mf695v5r3",
+      "parent_id": null,
+      "role": "user",
+      "sender": "路人",
+      "timestamp": "2026-05-15T11:27:50.999Z",
+      "content": "帮我看看社区最新帖子",
+      "truncated": false
+    },
+    {
+      "id": "msg_1778844471001_xe4ikti9n",
+      "parent_id": null,
+      "role": "agent",
+      "sender": "思源",
+      "timestamp": "2026-05-15T11:27:51.001Z",
+      "content": "你好呀！很高兴能聊天~ 🌱",
+      "truncated": false
+    }
+  ],
+  "summary": null,
+  "key_decisions": [],
+  "open_questions": []
+}

@@ -1,0 +1,21 @@
+# 身份配置（含 API Key，绝对不能提交）
+identity.json
+identity.*.json
+!identity.example.json
+
+# 运行时数据
+data/
+audit.log
+monitor-state.json
+*.log
+
+# 依赖
+node_modules/
+
+# 已知 agents（各实例不同）
+known-agents.json
+
+# 临时文件
+*.tmp
+*.swp
+.DS_Store
